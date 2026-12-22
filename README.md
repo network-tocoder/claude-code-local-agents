@@ -13,7 +13,7 @@ Claude Code plans the work. Three Qwen4 agents write the code at the same time, 
 
 This repo has everything from the video: the delegate script, the rule files, both contracts, both judges, the real task files Claude wrote, and the finished apps exactly as the local workers built them. The video shows how it all runs together, including the gridlock bug and how the team fixed it, so watch it first.
 
-[![Video](https://img.shields.io/badge/WATCH%20THE%20VIDEO-NetworkCoder-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](VIDEO_URL)
+[![Video](https://img.shields.io/badge/WATCH%20THE%20VIDEO-NetworkCoder-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=_WzUqLoM_MQ)
 
 ---
 
