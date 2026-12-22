@@ -1,0 +1,120 @@
+/* Traffic City UI - HUD + controls (owner w3).
+   Dark theme matching the page. All rules are scoped to .hud-* / .ctl-*
+   classes created by ui/hud.js and ui/controls.js. */
+
+/* ---- HUD ---- */
+
+.hud-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.hud-tile {
+  min-width: 0;
+  padding: 10px 12px;
+  background: #131a2a;
+  border: 1px solid #232a3d;
+  border-radius: 12px;
+}
+
+.hud-value {
+  font-size: 32px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  color: #e8ebf3;
+  white-space: nowrap;
+}
+
+.hud-label {
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8b93a7;
+}
+
+.hud-tile-done .hud-value { color: #4ade80; }
+.hud-tile-jam .hud-value { color: #fbbf24; }
+
+.hud-jam-bar {
+  margin-top: 8px;
+  height: 6px;
+  border-radius: 3px;
+  background: #232a3d;
+  overflow: hidden;
+}
+
+.hud-jam-fill {
+  height: 100%;
+  width: 0;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #f59e0b, #ef4444);
+  transition: width 0.2s linear;
+}
+
+/* ---- Controls ---- */
+
+.ctl-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: #131a2a;
+  border: 1px solid #232a3d;
+  border-radius: 12px;
+}
+
+.ctl-btn {
+  width: 100%;
+  padding: 10px 12px;
+  background: #1b2436;
+  border: 1px solid #232a3d;
+  border-radius: 10px;
+  color: #e8ebf3;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.ctl-btn:hover {
+  background: #243049;
+  border-color: #3a4763;
+}
+
+.ctl-btn:active {
+  transform: translateY(1px);
+}
+
+.ctl-btn-rush {
+  background: #7c2d12;
+  border-color: #9a3412;
+  color: #ffedd5;
+}
+
+.ctl-btn-rush:hover {
+  background: #9a3412;
+  border-color: #c2410c;
+}
+
+.ctl-slider-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ctl-slider-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #8b93a7;
+}
+
+.ctl-slider-row input[type="range"] {
+  width: 100%;
+  accent-color: #60a5fa;
+  cursor: pointer;
+}

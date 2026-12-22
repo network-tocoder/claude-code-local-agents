@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Agent Monitor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; background: #0b0e17; color: #e8ebf3; font-family: system-ui, sans-serif; }
+    header { padding: 16px 24px; font-size: 22px; font-weight: 600; letter-spacing: .5px; }
+    #grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 0 24px 24px; }
+    .panel { background: #131826; border: 1px solid #232a3d; border-radius: 12px; padding: 16px; min-height: 120px; }
+  </style>
+  <link rel="stylesheet" href="charts.css">
+  <link rel="stylesheet" href="panels.css">
+</head>
+<body>
+  <header>Agent Monitor</header>
+  <div id="alert-slot"></div>
+  <div id="grid">
+    <section class="panel" id="gpu-panel"></section>
+    <section class="panel" id="chart-panel"></section>
+    <section class="panel" id="workers-panel"></section>
+    <section class="panel" id="events-panel"></section>
+  </div>
+  <script src="charts.js"></script>
+  <script src="panels.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

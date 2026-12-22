@@ -1,0 +1,67 @@
+{
+  "ts": 1734500300.0,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5060 Ti",
+    "vram_used_mb": 15890,
+    "vram_total_mb": 16311,
+    "util_pct": 99,
+    "power_w": 178.2,
+    "temp_c": 69
+  },
+  "engine": {
+    "requests_running": 3,
+    "tok_s_total": 92.8
+  },
+  "workers": [
+    {
+      "id": "w1",
+      "status": "done",
+      "task": "collector: server.py",
+      "tok_s": null,
+      "tokens_out": 20311,
+      "started": 1734500000.0
+    },
+    {
+      "id": "w2",
+      "status": "working",
+      "task": "charts: gpu gauges",
+      "tok_s": 46.0,
+      "tokens_out": 15004,
+      "started": 1734500100.0
+    },
+    {
+      "id": "w3",
+      "status": "failed",
+      "task": "panels: event feed",
+      "tok_s": null,
+      "tokens_out": 6610,
+      "started": 1734500150.0
+    }
+  ],
+  "events": [
+    {
+      "ts": 1734500290.0,
+      "worker": "w3",
+      "type": "test_failed",
+      "msg": "event feed order"
+    },
+    {
+      "ts": 1734500250.0,
+      "worker": "w1",
+      "type": "task_done",
+      "msg": "exit 0 in 250s"
+    },
+    {
+      "ts": 1734500200.0,
+      "worker": "w2",
+      "type": "test_passed",
+      "msg": "gauges render"
+    },
+    {
+      "ts": 1734500150.0,
+      "worker": "w3",
+      "type": "task_started",
+      "msg": "panels: event feed"
+    }
+  ]
+}

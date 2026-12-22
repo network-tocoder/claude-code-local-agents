@@ -1,0 +1,135 @@
+/* panels.css - owned by w3. Worker cards, event feed, alert banner.
+   Dark theme, big readable text. Scoped to #workers-panel, #events-panel,
+   #alert-slot so it never fights with charts.css (w2). */
+
+#alert-slot { padding: 0 24px; }
+
+.alert-banner {
+  display: block;
+  margin: 0 0 16px 0;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: #3d1220;
+  border: 1px solid #e5484d;
+  color: #ffd7d9;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: .3px;
+}
+
+.panel-title {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #aab3c9;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ---- worker cards ---- */
+.workers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.worker-card {
+  background: #1a2136;
+  border: 1px solid #2c3550;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.worker-id {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.worker-status {
+  align-self: flex-start;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #2c3550;
+  color: #aab3c9;
+}
+
+.worker-status.status-working { background: #123a5e; color: #6ec1ff; }
+.worker-status.status-idle    { background: #2c3550; color: #9aa5bd; }
+.worker-status.status-done    { background: #123d2a; color: #5ad08a; }
+.worker-status.status-failed  { background: #43151d; color: #ff7a80; }
+
+.worker-tok {
+  font-size: 20px;
+  font-weight: 600;
+  color: #e8ebf3;
+}
+
+.worker-task {
+  font-size: 15px;
+  color: #c3cadb;
+  word-break: break-word;
+}
+
+.worker-tokens {
+  font-size: 14px;
+  color: #8a93aa;
+}
+
+/* ---- event feed ---- */
+.event-feed {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.event-item {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 7px 4px;
+  border-bottom: 1px solid #232a3d;
+  font-size: 15px;
+}
+
+.event-time {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  color: #8a93aa;
+  white-space: nowrap;
+}
+
+.event-worker {
+  font-weight: 700;
+  color: #e8ebf3;
+  white-space: nowrap;
+}
+
+.event-type {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #2c3550;
+  color: #aab3c9;
+  white-space: nowrap;
+}
+
+.event-type.type-task_started { background: #123a5e; color: #6ec1ff; }
+.event-type.type-task_done    { background: #123d2a; color: #5ad08a; }
+.event-type.type-task_failed  { background: #43151d; color: #ff7a80; }
+.event-type.type-test_passed  { background: #123d2a; color: #5ad08a; }
+.event-type.type-test_failed  { background: #43151d; color: #ff7a80; }
+.event-type.type-note         { background: #2c3550; color: #9aa5bd; }
+
+.event-msg {
+  color: #c3cadb;
+  word-break: break-word;
+}

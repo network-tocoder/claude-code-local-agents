@@ -1,0 +1,3 @@
+#!/bin/sh
+# fake nvidia-smi for the judge: fixed numbers
+echo "NVIDIA GeForce RTX 5060 Ti, 14321, 16311, 93, 165.25, 64"

@@ -1,0 +1,61 @@
+{
+  "ts": 1734500000.0,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5060 Ti",
+    "vram_used_mb": 13104,
+    "vram_total_mb": 16311,
+    "util_pct": 88,
+    "power_w": 152.7,
+    "temp_c": 61
+  },
+  "engine": {
+    "requests_running": 2,
+    "tok_s_total": 71.4
+  },
+  "workers": [
+    {
+      "id": "w1",
+      "status": "working",
+      "task": "collector: sources.py",
+      "tok_s": 36.1,
+      "tokens_out": 9120,
+      "started": 1734499900.0
+    },
+    {
+      "id": "w2",
+      "status": "working",
+      "task": "charts: speed chart",
+      "tok_s": 35.3,
+      "tokens_out": 8710,
+      "started": 1734499910.0
+    },
+    {
+      "id": "w3",
+      "status": "idle",
+      "task": null,
+      "tok_s": null,
+      "tokens_out": 0,
+      "started": null
+    }
+  ],
+  "events": [
+    {
+      "ts": 1734499910.0,
+      "worker": "w2",
+      "type": "task_started",
+      "msg": "charts: speed chart"
+    },
+    {
+      "ts": 1734499900.0,
+      "worker": "w1",
+      "type": "task_started",
+      "msg": "collector: sources.py"
+    },
+    {
+      "ts": 1734499850.0,
+      "worker": "w3",
+      "type": "task_done",
+      "msg": "exit 0 in 212s"
+    }
+  ]
+}

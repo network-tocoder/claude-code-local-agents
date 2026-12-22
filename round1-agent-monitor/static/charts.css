@@ -1,0 +1,87 @@
+/* w2: styles for #gpu-panel and #chart-panel (dark theme, big numbers). */
+
+#gpu-panel .gpu-head {
+  margin-bottom: 12px;
+}
+#gpu-panel .gpu-name {
+  font-size: 14px;
+  color: #8a93a8;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#gpu-panel .metric-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+#gpu-panel .metric {
+  min-width: 110px;
+}
+#gpu-panel .metric-label {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #8a93a8;
+  margin-bottom: 4px;
+}
+#gpu-panel .metric-value {
+  font-size: 34px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #e8ebf3;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+#gpu-panel .vram-bar-wrap {
+  margin-top: 16px;
+  height: 10px;
+  border-radius: 5px;
+  background: #0b0e17;
+  border: 1px solid #232a3d;
+  overflow: hidden;
+}
+#gpu-panel .vram-bar {
+  height: 100%;
+  width: 0%;
+  background: #4fc3f7;
+  border-radius: 5px;
+  transition: width 0.6s ease;
+}
+#gpu-panel .vram-bar-hot {
+  background: #ef5350;
+}
+
+#chart-panel {
+  display: flex;
+  flex-direction: column;
+}
+#chart-panel .chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #c6cdda;
+}
+#chart-panel .legend-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+#chart-panel .legend-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+#chart-panel .speed-canvas {
+  flex: 1;
+  width: 100%;
+  min-height: 180px;
+  display: block;
+}
